@@ -158,7 +158,7 @@ function WhyUs() {
             We've sat on the other side of the table.
           </h2>
           <p className="mt-6 text-muted-foreground leading-relaxed max-w-xl">
-            Our team includes former lenders and leaders from many of the top technology commercial
+            Our team includes former lenders and leaders from some of the top technology commercial
             banks and venture debt funds. Having completed hundreds of transactions, we understand
             what drives lender decision-making. Stay focused on building your business while we
             manage the capital raise process end-to-end.

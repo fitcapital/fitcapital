@@ -40,6 +40,12 @@ export function Testimonials() {
         "fitcapital was a thoughtful, responsive partner throughout the process, and they took a lot off our plate while helping us get to an economically strong outcome efficiently. We'd absolutely work with them again.",
       name: "Founder-CEO, Savvy Wealth",
     },
+    {
+      type: "quote",
+      quote:
+        "fitcapital worked alongside our team to sharpen our story, focus on the right metrics, and time the market correctly. When we went out to lenders, we were ready, and it showed in the outcome.",
+      name: "CFO, SymphonyAI",
+    },
   ];
 
   const scrollRef = useRef<HTMLDivElement>(null);
