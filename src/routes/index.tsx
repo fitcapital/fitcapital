@@ -158,9 +158,10 @@ function WhyUs() {
             We've sat on the other side of the table.
           </h2>
           <p className="mt-6 text-muted-foreground leading-relaxed max-w-xl">
-            As former lenders, we've completed hundreds of transactions and understand what drives
-            lender decision-making. Stay focused on building your business and let our team manage
-            the capital raise process end-to-end.
+            Our team includes former lenders and leaders from many of the top technology commercial
+            banks and venture debt funds. Having completed hundreds of transactions, we understand
+            what drives lender decision-making. Stay focused on building your business while we
+            manage the capital raise process end-to-end.
           </p>
         </div>
         <div>
