@@ -17,19 +17,21 @@ import hyperbolic from "@/assets/clients/hyperbolic.png";
 const TIGHT = "h-4 md:h-6";
 const DEFAULT_SIZE = "h-7 md:h-10";
 const LARGER = "h-[2.1875rem] md:h-[3.125rem]";
+// 25% below DEFAULT_SIZE (28px -> 21px, 40px -> 30px)
+const SMALLER = "h-[1.3125rem] md:h-[1.875rem]";
 
 const LOGOS: { src: string; alt: string; sizeClass?: string; className?: string }[] = [
   { src: cloudhesive, alt: "CloudHesive", className: "brightness-0 invert contrast-200" },
-  { src: hyperbolic, alt: "Hyperbolic" },
+  { src: hyperbolic, alt: "Hyperbolic", sizeClass: SMALLER },
   { src: incorta, alt: "Incorta", sizeClass: TIGHT },
   { src: observe, alt: "Observe" },
   { src: obsidian, alt: "Obsidian" },
   { src: pipedreams, alt: "Pipedreams", sizeClass: LARGER },
   { src: praxent, alt: "Praxent", sizeClass: TIGHT },
   { src: savvy, alt: "Savvy" },
-  { src: stake, alt: "Stake" },
+  { src: stake, alt: "Stake", sizeClass: SMALLER },
   { src: symphonyai, alt: "SymphonyAI", sizeClass: TIGHT },
-  { src: tqa, alt: "TQA" },
+  { src: tqa, alt: "TQA", sizeClass: SMALLER },
   { src: trustlogix, alt: "TrustLogix" },
 ];
 
