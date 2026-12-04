@@ -9,6 +9,7 @@ import trustlogix from "@/assets/clients/trustlogix.png";
 import incorta from "@/assets/clients/incorta.png";
 import praxent from "@/assets/clients/praxent.png";
 import symphonyai from "@/assets/clients/symphonyai.png";
+import hyperbolic from "@/assets/clients/hyperbolic.png";
 
 // Existing logos are pre-padded at ~30px tall. The three new logos have tight
 // bounding boxes and native height 70px, so they render ~2x larger at the same
@@ -19,6 +20,7 @@ const LARGER = "h-[2.1875rem] md:h-[3.125rem]";
 
 const LOGOS: { src: string; alt: string; sizeClass?: string; className?: string }[] = [
   { src: cloudhesive, alt: "CloudHesive", className: "brightness-0 invert contrast-200" },
+  { src: hyperbolic, alt: "Hyperbolic" },
   { src: incorta, alt: "Incorta", sizeClass: TIGHT },
   { src: observe, alt: "Observe" },
   { src: obsidian, alt: "Obsidian" },
